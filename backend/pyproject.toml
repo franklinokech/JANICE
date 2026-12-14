@@ -3,12 +3,12 @@ name = "janice-backend"
 version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
-    "django>=6.1.3",
+    "django>=6.1.4",
     "djangorestframework>=3.18.3",
     "djangorestframework-stubs>=3.18.2",
     "psycopg[binary]>=3.3.9",
     "ruff>=0.17.6",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
 ]
 
 [dependency-groups]
